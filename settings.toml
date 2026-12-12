@@ -202,8 +202,8 @@ photos = [
 
 [[work]]
 title = "KQED NEWSCAST"
-description = "At 2:30 mark, I read a story on opioid prevention in San Francisco"
-audio = "media/kqed-piece.mp3"
+description = "I report on opioid prevention programs in San Francisco"
+audio = "media/Emily Tenorio Molina_KQED.wav"
 image = "media/work/optional-photo.jpg"
 date = "September 2026"
 category = "Audio"
