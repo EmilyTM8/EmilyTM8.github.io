@@ -208,9 +208,18 @@ photos = [
 # Point "audio" at an mp3 file in your media folder. The photo
 # is optional. Clicking the work opens an audio player.
 
+media/Alameda County spot.mp3
 [[work]]
 title = "KQED NEWSCAST"
-description = "I report on opioid prevention programs in San Francisco"
+description = "I spoke with Alameda County supervisor about illegal dumping mititgation."
+audio = "media/Alameda County spot.mp3"
+image = "media/work/optional-photo.jpg"
+date = "October 2026"
+category = "Audio"
+
+[[work]]
+title = "KQED NEWSCAST"
+description = "I covered an opioid prevention programs in San Francisco"
 audio = "media/Emily Tenorio Molina_KQED.wav"
 image = "media/work/optional-photo.jpg"
 date = "September 2026"
