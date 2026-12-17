@@ -208,6 +208,13 @@ photos = [
 # Point "audio" at an mp3 file in your media folder. The photo
 # is optional. Clicking the work opens an audio player.
 
+[[work]]
+title = "KQED NEWSCAST"
+description = "I covered the anniversary of the Oakland Fires."
+audio = "media/Oak Fires spot.wav"
+image = "media/work/optional-photo.jpg"
+date = "October 2026"
+category = "Audio"
 
 [[work]]
 title = "KQED NEWSCAST"
