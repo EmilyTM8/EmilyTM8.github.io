@@ -208,10 +208,18 @@ photos = [
 # Point "audio" at an mp3 file in your media folder. The photo
 # is optional. Clicking the work opens an audio player.
 
-media/Alameda County spot.mp3
+
 [[work]]
 title = "KQED NEWSCAST"
-description = "I spoke with Alameda County supervisor about illegal dumping mititgation."
+description = "I covered the Port of Oakland launch of electric trucks."
+audio = "media/Oakland Port Trucks (1).wav"
+image = "media/work/optional-photo.jpg"
+date = "October 2026"
+category = "Audio"
+
+[[work]]
+title = "KQED NEWSCAST"
+description = "I spoke with an Alameda County supervisor about illegal dumping mitigation."
 audio = "media/Alameda County spot.mp3"
 image = "media/work/optional-photo.jpg"
 date = "October 2026"
