@@ -30,7 +30,7 @@ location = "Pittsburg, California"
 # Fill them in if they apply to you. If not, leave them empty.
 
 job_title = "Multimedia Journalist"     # Your role, like "Reporter" or "Photojournalist"
-employer = "KQED"      # Where you work, intern, or freelance most
+employer = "Independent Journalist"      # Where you work, intern, or freelance most
 
 # ── The look of your site ───────────────────────────────────
 #
@@ -73,14 +73,13 @@ favicon = ""                        # Tiny browser-tab icon. Empty = made for yo
 # A blank line starts a new paragraph.
 
 bio = """
-I'm a multimedia student at UC Berkeley Graduate School of Journalism, where I'm developing a Spanish-language news platform for Latino Bay Area communities.  
+I'm a multimedia student at UC Berkeley Graduate School of Journalism, where I'm developing a Spanish-language news platform for Latino Bay Area communities. I currently freelance for Greater Good Science Magazine, covering the relationships between Latino consumers and digital platforms. 
 
-I'm currently a newscast intern at KQED covering government, environment, and tech in Contra Costa County. 
+I spent six months as a newscast intern at KQED covering government, environment, and tech in Contra Costa County. 
 
 My stories have been published in Bay City News, Contra Costa Pulse, Council for Advancement of Science Writing, Student Press Law Center, and Knee Deep Times. 
 
-Current multimedia projects I'm working on include developing social media content for UC Berkeley Center of Emerging and Neglected Diseases, and contributing audio stories on data centers for UC Berkeley's Human Rights Center. 
-
+I also work part-time as a Science Communications Intern at UC Berkeley's Center of Emerging and Neglected Diseases,. 
 When I'm not reporting, you'll find me taking pictures of local museums, baking seasonal goods, and watching my favorite show in the world, The Simpsons. 
 """
 
@@ -104,6 +103,15 @@ footer = ""
 # ============================================================
 
 # ── Published stories: give them a url and they link out ────
+
+[[work]]
+title = "Oakland Approves a $13 Million Police Technology Contract With Axon Enterprise"
+description = "The surveillance company will supply the Oakland Police Department with seven new drones and AI assistant services, in addition to TASER and body camera devices."
+url = "https://www.kqed.org/news/12114591/oakland-approves-a-13-million-police-technology-contract-with-axon-enterprise"
+image = ""
+date = "December 2026"
+category = "Journalism"
+outlet = "KQED"
 
 [[work]]
 title = "Airbnb Exec Donates $100 Million to San Francisco Parks in Record Gift to City"
